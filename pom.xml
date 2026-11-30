@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.jpmml</groupId>
 		<artifactId>jpmml-parent</artifactId>
-		<version>1.0.22</version>
+		<version>1.0.23</version>
 	</parent>
 
 	<groupId>org.jpmml</groupId>
@@ -20,7 +20,7 @@
 	<licenses>
 		<license>
 			<name>GNU Affero General Public License (AGPL) version 3.0</name>
-			<url>http://www.gnu.org/licenses/agpl-3.0.html</url>
+			<url>https://www.gnu.org/licenses/agpl-3.0.html</url>
 		</license>
 	</licenses>
 
@@ -36,7 +36,7 @@
 	</issueManagement>
 
 	<properties>
-		<guava.version>[19.0, 33.7.2-jre]</guava.version>
+		<guava.version>[19.0, 33.8.0-jre]</guava.version>
 		<jcommander.version>2.0</jcommander.version>
 		<slf4j.version>2.0.20</slf4j.version>
 		<github-release.classifier>executable</github-release.classifier>
